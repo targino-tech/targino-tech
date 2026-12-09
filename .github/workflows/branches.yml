@@ -1,10 +1,14 @@
 # Branches padronizadas: só main, develop e staging.
 # - Garante que develop e staging existam (criadas a partir da main).
 # - Quando um PR é fechado, apaga a branch dele (se não for uma das três).
-# - Todo dia apaga qualquer outra branch que não tenha PR aberto.
+# - Todo dia (e quando este arquivo muda) apaga qualquer outra branch que não tenha PR aberto.
 name: Branches padrão
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/branches.yml"
   pull_request:
     types: [closed]
   schedule:
