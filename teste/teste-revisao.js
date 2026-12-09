@@ -1,4 +1,4 @@
-// Arquivo de teste do robô de revisão do Claude. Pode apagar.
+// Arquivo de teste do robô de revisão. Pode apagar.
 function media(numeros) {
   let soma = 0;
   for (let i = 0; i <= numeros.length; i++) {
